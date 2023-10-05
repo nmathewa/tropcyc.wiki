@@ -35,7 +35,11 @@ $$ v_p^2 = \frac{C_k}{C_d} \frac{T_s - T_o}{T_o} \Delta k $$
 
 # 6. Distance from land (DLAND)
 
+This is a direct observed quanitity in IBTRACKS
+
 
 # 7. Initial intensity change (INITW) 
+
+This should be calculated from the IBTRACKS, and either a varying index or a single value over 12 or 24 hours
 
 
