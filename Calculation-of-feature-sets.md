@@ -6,6 +6,8 @@
 > If averaged over a area we have the information from all the region below the cyclone 
 
 
+$$ Area = \pi r^2 $$
+
 
 # 2. Mid troposphere Humidity (MDTH)
 
