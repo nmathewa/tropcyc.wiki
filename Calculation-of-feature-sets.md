@@ -1,6 +1,11 @@
 
 # 1 . SST  (Sea Surface Temperature)
 
+  It is the temperature of sea surface at the the time of observation (3 hourly) , usually it is calculated over the region around the center of circulation (excluding the land points). Either averaged over a circular area or at that point 
+
+> If averaged over a area we have the information from all the region below the cyclone 
+
+
 
 # 2. Mid troposphere Humidity (MDTH)
 
