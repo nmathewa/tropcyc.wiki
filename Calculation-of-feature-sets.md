@@ -12,12 +12,23 @@ $$ Area = \pi r^2 $$
 $$ t = \cases{} $$
 
 
+where r is the threshold based on on fixed region around the cyclone. 
+
+
+
 # 2. Mid troposphere Humidity (MDTH)
+
+The 500 Hpa RH
+
 
 # 3. low level vorticity (LLV) 
 
 
+The 850 Hpa vorticity is calcualated 
+
 # 4. Maximum Potential Intensity (MPI)
+
+$$ v_p^2 = \frac{C_k}{C_d} \frac{T_s - T_o}{T_o} \Delta k $$
 
 
 # 5. Surface Pressure (SPH)
