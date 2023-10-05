@@ -6,7 +6,8 @@
 > If averaged over a area we have the information from all the region below the cyclone 
 
 
-$$ Area = \pi r^2 $$ where r is the radius of the annular region 
+$$ Area = \pi r^2 $$ 
+where r is the radius of the annular region 
 
 $$ t = \cases{} $$
 
