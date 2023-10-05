@@ -7,7 +7,7 @@
 
 
 $$ Area = \pi r^2 $$
-where r is the radius of the annular region 
+
 
 $$ t = \cases{} $$
 
