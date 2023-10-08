@@ -30,6 +30,7 @@ The 850 Hpa vorticity is calcualated
 
 $$ v_p^2 = \frac{C_k}{C_d} \frac{T_s - T_o}{T_o} \Delta k $$
 
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwir2tDU8-aBAxVvQjABHWTjDBcQFnoECA8QAQ&url=https%3A%2F%2Fgmd.copernicus.org%2Farticles%2F14%2F2351%2F2021%2F&usg=AOvVaw01BW2RrZWeQld7DpqGv45r&opi=89978449
 
 # 5. Surface Pressure (SPH)
 
