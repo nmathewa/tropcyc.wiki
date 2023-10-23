@@ -1,4 +1,48 @@
 
+# Preprocessing
+
+```python
+scalerx = MinMaxScaler()
+scalery = MinMaxScaler()
+
+
+scalery.fit(dataset['USA_WIND'].values.reshape(-1,1))
+
+
+df_scaled = pd.DataFrame(scalerx.fit_transform(dataset),columns=dataset.columns)
+
+
+
+
+
+df_scaled['SID'] = dataset_ori['SID']
+
+
+req_cols = ['SID','lead','pres_mean','sst_mean','rh_data',
+                        'vo_data','cor_param',
+                        'pers','USA_WIND']
+n_data = df_scaled[req_cols].dropna(how='any',axis=0)
+
+unique_sids = n_data['SID'].unique()
+
+train_sids, test_sids = train_test_split(unique_sids,test_size=0.2,random_state=1)
+
+train_data = n_data[n_data['SID'].isin(train_sids)]
+
+test_data = n_data[n_data['SID'].isin(test_sids)]
+
+
+
+X_train = train_data.drop(['USA_WIND','SID'],axis=1).values
+
+y_train = train_data['USA_WIND'].values
+
+
+X_test = test_data.drop(['USA_WIND','SID'],axis=1).values
+y_test = test_data['USA_WIND'].values
+
+
+```
 
 # Model 
 
