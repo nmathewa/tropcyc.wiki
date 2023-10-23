@@ -1,6 +1,6 @@
 # Trajectory Plots 
 
-[# Issue 4](../Issues/4)
+[# Issue 4](../issues/4)
 
 ![image](https://github.com/nmathewa/tropcyc/assets/66082244/c8a8893c-ea79-4b59-8fba-8b0e51b2d5f4)
 
