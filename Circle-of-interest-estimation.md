@@ -1,5 +1,7 @@
 ## Annular Average estimation
 
+[#1](../issues/1)
+
 ```python
 def angular_average(var_dset,lat,lon,radius=1000,test=False):
     if isinstance(var_dset,float):
@@ -47,3 +49,4 @@ def angular_average(var_dset,lat,lon,radius=1000,test=False):
         else :
             return annul_mean 
 ```
+
