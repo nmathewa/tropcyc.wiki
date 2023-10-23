@@ -1,4 +1,11 @@
 
+# Feature Creation
+
+1. Annular mean of RH,VORT,SST and Pressure
+2. Calculation of Coriolis parameter
+3. DIST2LAND from IBTRACKS
+
+
 # Preprocessing
 
 ```python
