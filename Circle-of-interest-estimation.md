@@ -1,5 +1,6 @@
 ## Annular Average of interest
 
+```python
 def angular_average(var_dset,lat,lon,radius=1000,test=False):
     if isinstance(var_dset,float):
         return var_dset
