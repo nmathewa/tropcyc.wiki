@@ -50,3 +50,7 @@ def angular_average(var_dset,lat,lon,radius=1000,test=False):
             return annul_mean 
 ```
 
+
+## Annular image of variables
+
+
