@@ -1,6 +1,6 @@
 ## Annular Average estimation
 
-[#1](../issues/1)
+[#5 Issue](../issues/5)
 
 ```python
 def angular_average(var_dset,lat,lon,radius=1000,test=False):
