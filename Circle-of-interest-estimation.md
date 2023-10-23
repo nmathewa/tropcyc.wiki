@@ -1,4 +1,4 @@
-## Annular Average of interest
+## Annular Average estimation
 
 ```python
 def angular_average(var_dset,lat,lon,radius=1000,test=False):
