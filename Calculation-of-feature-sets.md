@@ -48,3 +48,10 @@ This should be calculated from the IBTRACKS, and either a varying index or a sin
 Method : Using the ERA5 gridded u and v AMV components are averaged over an upper layer (150, 200, 250, and 300 hPa) and a lower layer (700, 775, 850, and 925 hPa). The difference in these averaged components is used to compute the speed shear between the upper and lower layers. 
 
 The presence/lack of atmospheric wind shear is vital to hindering/supporting TC development. A low shear environment is favorable for tropical cyclone development, while a high shear environment will deter a immature TC region from (further) developing or destroy an already mature TC. Shear values below 20 kts (10 m/s) are considered low enough for tropical cyclogenesis. 
+
+
+$$ U_{shear} =  Mean[{(u_{upper}) - (u_{lower})}] $$
+
+$$ V_{shear} =  Mean[{(v_{upper}) - (v_{lower})}] $$
+
+$$ shear =  \sqrt{(U_{shear})^{2} + (V_{shear})^{2}} $$
