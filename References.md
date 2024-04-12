@@ -16,6 +16,10 @@
 
 ## Methodology (ANN)
 
+
+
 # Misc
+
+1. [Genetic Algorithm intro](https://medium.com/data-analytics-magazine/genetic-algorithms-unleashed-optimize-your-problems-with-the-power-of-evolution-5bb2c4b370df)
 
 
