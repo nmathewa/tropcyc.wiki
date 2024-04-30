@@ -15,3 +15,13 @@ The 200 hPa temperature in a cyclone is a valuable tool for understanding and fo
 ## Vertical wind shear (800 - 200 hPa winds)
 
 
+
+## Mid tropospheric humidity
+
+
+## Initial intensity 
+
+
+## Low level vorticity 
+
+
