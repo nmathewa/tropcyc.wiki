@@ -11,3 +11,7 @@ The 200 hPa temperature in a cyclone is a valuable tool for understanding and fo
 * A very warm 200 hPa temperature (above -60 degrees Celsius) is often associated with a rapidly intensifying cyclone.
 * A cyclone with a very cold 200 hPa temperature (below -70 degrees Celsius) is often associated with a weakening cyclone.
 * A cyclone with a warm 200 hPa temperature on one side and a cold 200 hPa temperature on the other side is likely to be moving towards the colder side.
+
+## Vertical wind shear (800 - 200 hPa winds)
+
+
