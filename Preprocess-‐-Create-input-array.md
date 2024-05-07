@@ -1,0 +1,1 @@
+This section for creating the input array X and Y 
