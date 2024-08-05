@@ -12,4 +12,4 @@ ib_data = pd.read_csv(main_dir+'final_filtered_storms1980.csv').dropna(how='any'
 ib_data_tracks = ib_data[['SID','datetime','LAT','LON','USA_WIND','DIST2LAND']]
 
 ```
-![image](https://github.com/user-attachments/assets/4bffa774-8e69-4ac8-b261-93d6019957b9 | width=100)
+< img src="https://github.com/user-attachments/assets/4bffa774-8e69-4ac8-b261-93d6019957b9" width="100")
