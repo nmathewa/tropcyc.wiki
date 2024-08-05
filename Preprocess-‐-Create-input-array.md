@@ -36,4 +36,18 @@ def only_na_basin(df):
 only_neatlantic = period_new.groupby('SID').apply(only_na_basin).reset_index(drop=True)
 
 ```
+### Filter for more prolonged storms (storms persist more than 24 hours) 
+
+```python
+counts = only_neatlantic.groupby('SID').count().iloc[:,0]
+
+counts_12 = counts[counts > 12].index
+
+persist_storms = period_new[period_new['SID'].isin(counts_12)]
+
+# add month (for season filter)
+persist_storms['month']= persist_storms['datetime'].dt.month
+
+```
+
 
