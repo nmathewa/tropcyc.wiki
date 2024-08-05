@@ -85,7 +85,20 @@ ocean_only = exclude_et.groupby('SID').apply(mask_lands).reset_index(drop=True)
 
 ```
 
+## final dataframe 
 
+
+```python
+
+req_cols = ['SID','SEASON','NUMBER','BASIN','SUBBASIN',
+            'NAME','datetime','NATURE','LAT','LON',
+            'DIST2LAND','LANDFALL','STORM_SPEED','STORM_DIR','USA_WIND']
+
+final_storms = ocean_only[req_cols]
+
+final_storms.to_csv('final_filtered_storms.csv')
+
+```
 
 
 
