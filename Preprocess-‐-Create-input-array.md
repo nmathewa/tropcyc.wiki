@@ -50,4 +50,42 @@ persist_storms['month']= persist_storms['datetime'].dt.month
 
 ```
 
+### Mask lands and finds the first time of landfall 
+
+1. Multiple landfalls are ignored 
+
+```python
+def mask_lands(df):
+    ordered_df = df.sort_values(by='datetime')
+    lat = ordered_df['LAT']
+    lon = ordered_df['LON']
+    ocean_mask = pd.Series(globe.is_ocean(lat=lat,lon=lon))
+    idx_false = ocean_mask.idxmin()
+    if idx_false == 0:
+        return df
+    else:
+        land_mask = ocean_mask.iloc[:idx_false]
+        final_masked = ordered_df.iloc[:idx_false,:]
+        return final_masked
+
+
+
+# if it creates a landfall for the first time drop over there
+
+
+def filter_ET(df):
+    ordered_df = df.sort_values(by='datetime')
+    lat_filter = ordered_df['LAT'] <= 30
+    filter_df = ordered_df[lat_filter]
+    return filter_df
+
+exclude_et = persist_storms.groupby('SID').apply(filter_ET).reset_index(drop=True)
+
+ocean_only = exclude_et.groupby('SID').apply(mask_lands).reset_index(drop=True)
+
+```
+
+
+
+
 
